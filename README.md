@@ -1,5 +1,4 @@
 # MyPrivateSpace 🔐
-
 ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
@@ -35,3 +34,14 @@ npm run dev     # start the development server
 npm run build   # production build
 npm run preview # preview the production build
 ```
+
+## Author
+
+**Amartya Kushwaha** — final-year B.Tech CSE (AI & ML), R.R. Institute of Modern Technology, Lucknow.
+
+- GitHub: [@iamartya15](https://github.com/iamartya15)
+- LinkedIn: [Amartya Kushwaha](https://www.linkedin.com/in/amartya-kushwaha-70204832b)
+
+## License
+
+See [LICENSE](LICENSE) for the license terms.
